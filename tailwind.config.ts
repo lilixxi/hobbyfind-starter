@@ -47,6 +47,16 @@ const config = {
           DEFAULT: 'hsl(var(--card))',
           foreground: 'hsl(var(--card-foreground))',
         },
+        brand: {
+          DEFAULT: '#FF385C',
+          light: '#FFE1E7',
+          accent: '#E31C5F',
+        },
+        'bg-subtle': '#F7F7F7',
+        'text-main': '#222222',
+        'text-sub': '#717171',
+        'border-custom': '#EBEBEB',
+        hover: '#F7F7F7',
       },
       borderRadius: {
         lg: 'var(--radius)',
